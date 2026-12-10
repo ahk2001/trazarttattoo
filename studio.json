@@ -1,0 +1,215 @@
+{
+  "brand": {
+    "name": "TRAZART Tattoo",
+    "tagline": "Estudio de Tatuajes",
+    "city": "Torre del Mar",
+    "neighborhood": "Málaga",
+    "year": "2026"
+  },
+  "seo": {
+    "title": "TRAZART Tattoo — Estudio de Tatuajes en Torre del Mar, Málaga",
+    "description": "Estudio de tatuajes en Torre del Mar (Vélez-Málaga). Especialistas en Realismo, Blackwork, Fine Line, Color y Anime bajo protocolo sanitario homologado."
+  },
+  "contact": {
+    "whatsapp": "34699586316",
+    "phone_display": "+34 699 58 63 16",
+    "instagram_handle": "trazart_studiotattoo",
+    "instagram_url": "https://www.instagram.com/trazart_studiotattoo/",
+    "address": "Calle Custodio Puga, 6 · 29740 Torre del Mar, Málaga",
+    "schedule": "Lunes a Sábado · 11:00 a 20:00 (con cita previa)",
+    "maps_query": "Calle Custodio Puga 6, 29740 Torre del Mar, Malaga, Espana",
+    "whatsapp_default_msg": "Hola TRAZART Tattoo, quiero pedir presupuesto para un tatuaje."
+  },
+  "legal": {
+    "company_name": "TRAZART Tattoo Studio",
+    "legal_address": "Calle Custodio Puga, 6, 29740 Torre del Mar, Málaga, España",
+    "health_registry_region": "Andalucía",
+    "nif_cif": "",
+    "email": ""
+  },
+  "images": {
+    "hero_desktop": "assets/images/homedesktop.webp",
+    "hero_mobile": "assets/images/homemobile.webp",
+    "studio_space": "assets/images/studio-space.webp"
+  },
+  "works_section": {
+    "statement_html": "Piezas reales <span>sin filtros ni retoques.</span> Tinta sólida, trazo preciso y cicatrización honesta <span>en nuestra piel.</span>",
+    "items": [
+      {
+        "video": "assets/videos/video-01.mp4",
+        "alt": "Tatuaje de realismo en antebrazo de mujer con tocado de búho, bosque de pinos y hoguera",
+        "title": "Mujer y búho",
+        "category": "realismo",
+        "artist": "Miguel Ángel",
+        "style_label": "Realismo · Antebrazo",
+        "year": "2026",
+        "caption": "REALISMO / MIGUEL ÁNGEL · ANTEBRAZO — RETRATO CON BÚHO, PINAR Y FUEGO"
+      },
+      {
+        "video": "assets/videos/video-02.mp4",
+        "alt": "Tatuaje de realismo en negro y gris de guerrera nórdica y lanceros en antebrazo",
+        "title": "Guerrera nórdica",
+        "category": "realismo",
+        "artist": "Miguel Ángel",
+        "style_label": "Realismo · Negro y gris",
+        "year": "2026",
+        "caption": "REALISMO / MIGUEL ÁNGEL · ANTEBRAZO — RETRATO EN NEGRO Y GRIS CON LANCEROS"
+      },
+      {
+        "video": "assets/videos/video-03.mp4",
+        "alt": "Sesión de tatuaje en cabina en TRAZART Tattoo Studio",
+        "title": "Sesión en cabina",
+        "category": "estudio",
+        "artist": "Miguel Ángel",
+        "style_label": "Estudio · Proceso real",
+        "year": "2026",
+        "caption": "ESTUDIO / TRAZART TATTOO · TORRE DEL MAR — DISEÑO Y EJECUCIÓN EN CABINA"
+      },
+      {
+        "video": "assets/videos/video-04.mp4",
+        "alt": "Tatuaje a color de gato atigrado entre pétalos de peonía rosa",
+        "title": "Gato y peonía",
+        "category": "color",
+        "artist": "Miguel Ángel",
+        "style_label": "Color · Neotradicional",
+        "year": "2026",
+        "caption": "COLOR / MIGUEL ÁNGEL · BRAZO — RETRATO FELINO CON PEONÍA ROSA"
+      },
+      {
+        "video": "assets/videos/video-05.mp4",
+        "alt": "Tatuaje blackwork ornamental en brazalete con mandala y degradados en antebrazo",
+        "title": "Brazalete mandala",
+        "category": "blackwork",
+        "artist": "Miguel Ángel",
+        "style_label": "Blackwork · Ornamental",
+        "year": "2026",
+        "caption": "BLACKWORK / MIGUEL ÁNGEL · ANTEBRAZO — BRAZALETE GEOMÉTRICO Y MANDALA"
+      }
+    ]
+  },
+  "artist": {
+    "role_eyebrow": "Artista principal",
+    "name": "Miguel Ángel",
+    "specialty": "Realismo & Freehand",
+    "image": "assets/images/artist-01.webp",
+    "alt": "Miguel Ángel, artista principal de TRAZART Tattoo en Torre del Mar"
+  },
+  "showcase": {
+    "eyebrow": "Archivo técnico · Sin filtros",
+    "heading": "Piezas en detalle",
+    "items": [
+      {
+        "image": "assets/images/tattoo-01.webp",
+        "alt": "Tatuaje conmemorativo en negro y gris de abuelo y niño bajo la luna llena",
+        "tab_title": "Recuerdo bajo la luna",
+        "tab_subtitle": "Realismo · Miguel Ángel",
+        "stage_title": "Escena familiar bajo la luna",
+        "desc": "Composición narrativa en negro y gris con atmósfera nocturna, luna llena y detalle fino en la indumentaria para preservar un recuerdo familiar con volumen limpio.",
+        "artist": "Miguel Ángel",
+        "zone": "Antebrazo",
+        "duration": "1 sesión · Negro y gris",
+        "style": "Realismo"
+      },
+      {
+        "image": "assets/images/tattoo-02.webp",
+        "alt": "Tatuaje a todo color de pequeño dinosaurio sonriente estilo cartoon",
+        "tab_title": "Dinosaurio a color",
+        "tab_subtitle": "Color · Miguel Ángel",
+        "stage_title": "Dinosaurio cartoon a color",
+        "desc": "Saturación sólida en verdes, amarillos y naranjas con contraste cálido y luces blancas puntuales para lograr relieve tridimensional sobre la piel.",
+        "artist": "Miguel Ángel",
+        "zone": "Brazo",
+        "duration": "1 sesión · Full Color",
+        "style": "Color"
+      },
+      {
+        "image": "assets/images/tattoo-03.webp",
+        "alt": "Tatuaje estilo anime de Goku y Gohan de Dragon Ball en hombro",
+        "tab_title": "Goku y Gohan",
+        "tab_subtitle": "Anime · Miguel Ángel",
+        "stage_title": "Goku, Gohan y cápsula espacial",
+        "desc": "Pieza de manga y anime en negro y gris con trazo limpio, sombreado suave en trama y composición anatómica adaptada a la curva del hombro.",
+        "artist": "Miguel Ángel",
+        "zone": "Hombro y brazo superior",
+        "duration": "1 sesión · Anime",
+        "style": "Anime"
+      },
+      {
+        "image": "assets/images/tattoo-04.webp",
+        "alt": "Tatuaje fine line botánico de peonía y ramas de hojas en hombro y clavícula",
+        "tab_title": "Peonía y ramas",
+        "tab_subtitle": "Fine Line · TRAZART Tattoo",
+        "stage_title": "Peonía botánica en hombro y clavícula",
+        "desc": "Flujo orgánico diseñado sobre la anatomía del hombro hasta la clavícula, combinando línea fina precisa con sombreado punteado suave en pétalos y hojas.",
+        "artist": "TRAZART Tattoo",
+        "zone": "Hombro y clavícula",
+        "duration": "1 sesión · Fine Line",
+        "style": "Fine Line"
+      }
+    ]
+  },
+  "reviews": {
+    "title": "Clientes que confían en nuestra tinta.",
+    "subtitle": "Opiniones reales sobre el trato, la limpieza de las cabinas y el resultado tras la cicatrización.",
+    "items": [
+      {
+        "quote": "\"Me hice un antebrazo entero de realismo con Miguel Ángel y el nivel de detalle es impresionante.\"",
+        "detail": "Todo el material estéril abierto delante de mí, estudio impecable en Torre del Mar y trato cercano de principio a fin.",
+        "author": "Alejandro Morales",
+        "initials": "AM",
+        "style": "Realismo"
+      },
+      {
+        "quote": "\"Buscaba una pieza botánica en línea fina que fluyera por el hombro y clavícula, y acertaron a la primera.\"",
+        "detail": "Me asesoraron con el tamaño y la colocación exacta para que quede elegante y cicatrice nítida.",
+        "author": "Paula Domínguez",
+        "initials": "PD",
+        "style": "Fine Line"
+      },
+      {
+        "quote": "\"Fui a por un tatuaje de Dragon Ball y superó cualquier expectativa. El sombreado y el trazo son brutales.\"",
+        "detail": "Presupuesto claro por WhatsApp desde el primer mensaje y cero prisas durante la sesión.",
+        "author": "Javier Herrera",
+        "initials": "JH",
+        "style": "Anime"
+      },
+      {
+        "quote": "\"Era mi primer tatuaje a color y estaba algo nervioso, pero en TRAZART transmiten mucha calma y profesionalidad.\"",
+        "detail": "Los colores quedaron súper vivos tras curar y las pautas de cuidado posterior fueron muy claras.",
+        "author": "Carmen Vázquez",
+        "initials": "CV",
+        "style": "Color"
+      }
+    ]
+  },
+  "faq": [
+    {
+      "question": "¿Cómo funciona la señal para reservar cita?",
+      "answer": "Para bloquear día y cabina solicitamos una señal previa que se descuenta íntegramente del precio final del tatuaje. Si necesitas cambiar la fecha, avísanos con al menos 48 horas de antelación por WhatsApp."
+    },
+    {
+      "question": "¿Qué cuidados debo seguir después de tatuarme?",
+      "answer": "Al terminar colocamos un parche protector transpirable o film según la pieza y te entregamos las indicaciones: lavado con jabón neutro, hidratación ligera sin exceso, evitar sol directo, piscina o mar durante 15 días y no rascar las costras."
+    },
+    {
+      "question": "¿Cuál es la edad mínima para tatuarse?",
+      "answer": "La edad mínima en nuestro estudio es de 18 años cumplidos, presentando DNI, NIE o pasaporte en vigor el día de la sesión."
+    },
+    {
+      "question": "¿Qué métodos de pago aceptáis en el estudio?",
+      "answer": "Aceptamos Bizum, tarjeta y efectivo directamente en el estudio. Escríbenos por WhatsApp con tu idea y zona del cuerpo para darte una valoración clara."
+    },
+    {
+      "question": "¿Hacéis diseños personalizados o cover-ups?",
+      "answer": "Sí. Trabajamos cada diseño a medida según tu anatomía. Si quieres cubrir un tatuaje antiguo, envíanos una foto nítida con luz natural por WhatsApp para valorarlo sin compromiso."
+    }
+  ],
+  "triage": {
+    "styles": ["Realismo", "Blackwork", "Fine Line", "Color", "Anime", "A consultar"],
+    "slots": [
+      { "label": "Flexible", "value": "Flexible", "default": true },
+      { "label": "Mañana", "value": "Mañana (11:00–14:30)", "default": false },
+      { "label": "Tarde", "value": "Tarde (15:30–20:00)", "default": false }
+    ]
+  }
+}

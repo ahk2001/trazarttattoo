@@ -1,0 +1,935 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TRAZART Tattoo — Estudio de Tatuajes en Torre del Mar, Málaga</title>
+  <meta name="description" content="Estudio de tatuajes en Torre del Mar (Vélez-Málaga). Especialistas en Realismo, Blackwork, Fine Line, Color y Anime bajo protocolo sanitario homologado." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23ffffff'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="is-preloading">
+  <!-- Preloader Backdrop -->
+  <div id="site-preloader" class="site-preloader" role="status" aria-live="polite" aria-label="Cargando TRAZART Tattoo">
+    <div class="preloader-track" aria-hidden="true">
+      <div id="preloader-bar" class="preloader-bar"></div>
+    </div>
+  </div>
+
+  <!-- SVG Filters for Hallucinogenic RGB Chromatic Split & Light Liquid Wave -->
+  <svg class="hero-svg-filters" aria-hidden="true">
+    <defs>
+      <filter id="liquid-wave" x="-5%" y="-5%" width="110%" height="110%">
+        <feTurbulence
+          type="fractalNoise"
+          baseFrequency="0.007 0.014"
+          numOctaves="1"
+          seed="2"
+          result="noise"
+        >
+          <animate
+            attributeName="baseFrequency"
+            dur="12s"
+            values="0.006 0.013;0.011 0.021;0.006 0.013"
+            repeatCount="indefinite"
+          />
+        </feTurbulence>
+        <feDisplacementMap
+          in="SourceGraphic"
+          in2="noise"
+          scale="14"
+          xChannelSelector="R"
+          yChannelSelector="G"
+        />
+      </filter>
+      <filter id="chroma-red" color-interpolation-filters="sRGB">
+        <feColorMatrix
+          type="matrix"
+          values="1 0 0 0 0
+                  0 0.25 0 0 0
+                  0 0 0 0 0
+                  0 0 0 1 0"
+        />
+      </filter>
+      <filter id="chroma-cyan" color-interpolation-filters="sRGB">
+        <feColorMatrix
+          type="matrix"
+          values="0 0 0 0 0
+                  0 0.85 0 0 0
+                  0 0 1 0 0
+                  0 0 0 1 0"
+        />
+      </filter>
+    </defs>
+  </svg>
+
+  <!-- Header -->
+  <header id="site-header" class="site-header">
+    <div class="site-header-inner">
+      <a href="#hero" class="brand-mark bold-m" aria-label="TRAZART Tattoo inicio">TRAZART Tattoo</a>
+
+      <a href="#hero" class="header-center-logo heading-4" aria-label="TRAZART Tattoo — Volver arriba">TRAZART Tattoo</a>
+
+      <a
+        href="https://wa.me/34699586316?text=Hola%20TRAZART%20Tattoo%2C%20quiero%20pedir%20presupuesto%20para%20un%20tatuaje."
+        target="_blank"
+        rel="noopener noreferrer"
+        class="nav-toggle"
+      >
+        <span class="nav-toggle-label regular-s">Presupuesto</span>
+      </a>
+
+      <nav id="site-nav" class="site-nav" aria-label="Navegación principal">
+        <a href="#trabajos" class="nav-link regular-s">Trabajos</a>
+        <a href="#equipo" class="nav-link regular-s">Equipo</a>
+        <a href="#contacto" class="nav-link regular-s">Contacto</a>
+        <a
+          href="https://wa.me/34699586316?text=Hola%20TRAZART%20Tattoo%2C%20quiero%20pedir%20presupuesto%20para%20un%20tatuaje."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="nav-link regular-s text-primary"
+        >
+          Presupuesto
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Hero (Minimalist Centered + Hallucinogenic Background) -->
+    <section id="hero" class="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-layer hero-layer-base"></div>
+        <div class="hero-layer hero-layer-echo"></div>
+        <div class="hero-layer hero-layer-red"></div>
+        <div class="hero-layer hero-layer-cyan"></div>
+        <div class="hero-focus-reveal"></div>
+        <div class="hero-spotlight"></div>
+        <div class="hero-vignette"></div>
+      </div>
+
+      <div class="hero-inner">
+        <div class="hero-bottom-bar">
+          <h1 id="hero-morph-title" class="hero-title-minimal" aria-label="TRAZART Tattoo">
+            <span class="hero-title-text" aria-hidden="true">
+              <span class="hero-word"><span class="hero-char">T</span><span class="hero-char">R</span><span class="hero-char">A</span><span class="hero-char">Z</span><span class="hero-char">A</span><span class="hero-char">R</span><span class="hero-char">T</span></span><span class="hero-char hero-char-space">&nbsp;</span><span class="hero-word"><span class="hero-char">T</span><span class="hero-char">a</span><span class="hero-char">t</span><span class="hero-char">t</span><span class="hero-char">o</span><span class="hero-char">o</span></span>
+            </span>
+          </h1>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Portfólio / Galeria (Full-Width Editorial Bands) -->
+    <section id="trabajos" class="section section-works">
+      <div class="works-intro">
+        <div class="container">
+          <div class="works-intro-grid reveal">
+            <div class="works-intro-meta">
+              <span class="works-kicker">(TRABAJOS)</span>
+              <div class="works-index-line">
+                <span class="works-index-num">02</span>
+                <span class="works-index-label">INSTAGRAM @TRAZART_STUDIOTATTOO</span>
+              </div>
+            </div>
+
+            <div class="works-intro-body">
+              <h2 class="works-statement">
+                Piezas reales <span>sin filtros ni retoques.</span> Tinta sólida, trazo preciso y cicatrización honesta <span>en nuestra piel.</span>
+              </h2>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tattoo-bands">
+        <article class="tattoo-card tattoo-band" data-category="realismo">
+          <div class="tattoo-band-bg" aria-hidden="true">
+            <img src="assets/images/video-01-poster.webp" alt="" loading="lazy" decoding="async" />
+          </div>
+          <div class="tattoo-band-inner">
+            <span class="tattoo-band-title">Mujer y búho</span>
+            <div class="tattoo-band-media">
+              <video class="tattoo-band-video" src="assets/videos/video-01.mp4" autoplay muted loop playsinline webkit-playsinline preload="metadata" poster="assets/images/video-01-poster.webp" aria-label="Tatuaje de realismo en antebrazo de mujer con tocado de búho, bosque de pinos y hoguera"></video>
+              <button type="button" class="tattoo-band-play" aria-label="Reproducir vídeo">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <polygon points="7,5 19,12 7,19" />
+                </svg>
+              </button>
+            </div>
+            <span class="tattoo-band-year">2026</span>
+          </div>
+          <span class="tattoo-band-caption">REALISMO / MIGUEL ÁNGEL · ANTEBRAZO — RETRATO CON BÚHO, PINAR Y FUEGO</span>
+        </article>
+
+        <article class="tattoo-card tattoo-band" data-category="realismo">
+          <div class="tattoo-band-bg" aria-hidden="true">
+            <img src="assets/images/video-02-poster.webp" alt="" loading="lazy" decoding="async" />
+          </div>
+          <div class="tattoo-band-inner">
+            <span class="tattoo-band-title">Guerrera nórdica</span>
+            <div class="tattoo-band-media">
+              <video class="tattoo-band-video" src="assets/videos/video-02.mp4" autoplay muted loop playsinline webkit-playsinline preload="metadata" poster="assets/images/video-02-poster.webp" aria-label="Tatuaje de realismo en negro y gris de guerrera nórdica y lanceros en antebrazo"></video>
+              <button type="button" class="tattoo-band-play" aria-label="Reproducir vídeo">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <polygon points="7,5 19,12 7,19" />
+                </svg>
+              </button>
+            </div>
+            <span class="tattoo-band-year">2026</span>
+          </div>
+          <span class="tattoo-band-caption">REALISMO / MIGUEL ÁNGEL · ANTEBRAZO — RETRATO EN NEGRO Y GRIS CON LANCEROS</span>
+        </article>
+
+        <article class="tattoo-card tattoo-band" data-category="estudio">
+          <div class="tattoo-band-bg" aria-hidden="true">
+            <img src="assets/images/video-03-poster.webp" alt="" loading="lazy" decoding="async" />
+          </div>
+          <div class="tattoo-band-inner">
+            <span class="tattoo-band-title">Sesión en cabina</span>
+            <div class="tattoo-band-media">
+              <video class="tattoo-band-video" src="assets/videos/video-03.mp4" autoplay muted loop playsinline webkit-playsinline preload="metadata" poster="assets/images/video-03-poster.webp" aria-label="Sesión de tatuaje en cabina en TRAZART Tattoo Studio"></video>
+              <button type="button" class="tattoo-band-play" aria-label="Reproducir vídeo">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <polygon points="7,5 19,12 7,19" />
+                </svg>
+              </button>
+            </div>
+            <span class="tattoo-band-year">2026</span>
+          </div>
+          <span class="tattoo-band-caption">ESTUDIO / TRAZART TATTOO · TORRE DEL MAR — DISEÑO Y EJECUCIÓN EN CABINA</span>
+        </article>
+
+        <article class="tattoo-card tattoo-band" data-category="color">
+          <div class="tattoo-band-bg" aria-hidden="true">
+            <img src="assets/images/video-04-poster.webp" alt="" loading="lazy" decoding="async" />
+          </div>
+          <div class="tattoo-band-inner">
+            <span class="tattoo-band-title">Gato y peonía</span>
+            <div class="tattoo-band-media">
+              <video class="tattoo-band-video" src="assets/videos/video-04.mp4" autoplay muted loop playsinline webkit-playsinline preload="metadata" poster="assets/images/video-04-poster.webp" aria-label="Tatuaje a color de gato atigrado entre pétalos de peonía rosa"></video>
+              <button type="button" class="tattoo-band-play" aria-label="Reproducir vídeo">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <polygon points="7,5 19,12 7,19" />
+                </svg>
+              </button>
+            </div>
+            <span class="tattoo-band-year">2026</span>
+          </div>
+          <span class="tattoo-band-caption">COLOR / MIGUEL ÁNGEL · BRAZO — RETRATO FELINO CON PEONÍA ROSA</span>
+        </article>
+
+        <article class="tattoo-card tattoo-band" data-category="blackwork">
+          <div class="tattoo-band-bg" aria-hidden="true">
+            <img src="assets/images/video-05-poster.webp" alt="" loading="lazy" decoding="async" />
+          </div>
+          <div class="tattoo-band-inner">
+            <span class="tattoo-band-title">Brazalete mandala</span>
+            <div class="tattoo-band-media">
+              <video class="tattoo-band-video" src="assets/videos/video-05.mp4" autoplay muted loop playsinline webkit-playsinline preload="metadata" poster="assets/images/video-05-poster.webp" aria-label="Tatuaje blackwork ornamental en brazalete con mandala y degradados en antebrazo"></video>
+              <button type="button" class="tattoo-band-play" aria-label="Reproducir vídeo">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <polygon points="7,5 19,12 7,19" />
+                </svg>
+              </button>
+            </div>
+            <span class="tattoo-band-year">2026</span>
+          </div>
+          <span class="tattoo-band-caption">BLACKWORK / MIGUEL ÁNGEL · ANTEBRAZO — BRAZALETE GEOMÉTRICO Y MANDALA</span>
+        </article>
+      </div>
+
+      <a
+        href="https://www.instagram.com/trazart_studiotattoo/"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="works-all-bar reveal"
+      >
+        <span class="works-all-text">Ver más trabajos en @trazart_studiotattoo <sup>(5)</sup></span>
+        <svg class="icon works-all-arrow" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M5 12h14M13 6l6 6-6 6" />
+        </svg>
+      </a>
+    </section>
+
+    <!-- 3. O Tatuador (Artista residente — Fullscreen) -->
+    <section id="equipo" class="section artist-fullscreen reveal">
+      <div class="artist-fullscreen-media">
+        <img
+          src="assets/images/artist-01.webp"
+          alt="Miguel Ángel, artista principal de TRAZART Tattoo en Torre del Mar"
+          class="artist-fullscreen-img"
+          loading="lazy"
+          decoding="async"
+        />
+      </div>
+      <div class="artist-fullscreen-overlay">
+        <div class="artist-fullscreen-meta">
+          <span class="eyebrow bold-s">Artista principal</span>
+          <h2 class="artist-fullscreen-name">Miguel Ángel</h2>
+          <p class="artist-fullscreen-role">Realismo &amp; Freehand</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Portfólio em Destaque (Piezas en detalle — Formato Split Interativo) -->
+    <section id="destacados" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow bold-s">Archivo técnico · Sin filtros</span>
+          <h2 class="heading-2">Piezas en detalle</h2>
+        </div>
+
+        <div class="showcase-layout reveal">
+          <div class="showcase-list" role="tablist" aria-label="Seleccionar pieza destacada">
+            <button
+              type="button"
+              class="showcase-item is-active"
+              role="tab"
+              aria-selected="true"
+              data-showcase-src="assets/images/tattoo-01.webp"
+              data-showcase-alt="Tatuaje conmemorativo en negro y gris de abuelo y niño bajo la luna llena"
+              data-showcase-title="Escena familiar bajo la luna"
+              data-showcase-desc="Composición narrativa en negro y gris con atmósfera nocturna, luna llena y detalle fino en la indumentaria para preservar un recuerdo familiar con volumen limpio."
+              data-showcase-artist="Miguel Ángel"
+              data-showcase-zone="Antebrazo"
+              data-showcase-duration="1 sesión · Negro y gris"
+            >
+              <div class="showcase-item-left">
+                <span class="showcase-index">01</span>
+                <div class="stack-sm">
+                  <span class="bold-m">Recuerdo bajo la luna</span>
+                  <span class="regular-s">Realismo · Miguel Ángel</span>
+                </div>
+              </div>
+              <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </button>
+
+            <button
+              type="button"
+              class="showcase-item"
+              role="tab"
+              aria-selected="false"
+              data-showcase-src="assets/images/tattoo-02.webp"
+              data-showcase-alt="Tatuaje a todo color de pequeño dinosaurio sonriente estilo cartoon"
+              data-showcase-title="Dinosaurio cartoon a color"
+              data-showcase-desc="Saturación sólida en verdes, amarillos y naranjas con contraste cálido y luces blancas puntuales para lograr relieve tridimensional sobre la piel."
+              data-showcase-artist="Miguel Ángel"
+              data-showcase-zone="Brazo"
+              data-showcase-duration="1 sesión · Full Color"
+            >
+              <div class="showcase-item-left">
+                <span class="showcase-index">02</span>
+                <div class="stack-sm">
+                  <span class="bold-m">Dinosaurio a color</span>
+                  <span class="regular-s">Color · Miguel Ángel</span>
+                </div>
+              </div>
+              <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </button>
+
+            <button
+              type="button"
+              class="showcase-item"
+              role="tab"
+              aria-selected="false"
+              data-showcase-src="assets/images/tattoo-03.webp"
+              data-showcase-alt="Tatuaje estilo anime de Goku y Gohan de Dragon Ball en hombro"
+              data-showcase-title="Goku, Gohan y cápsula espacial"
+              data-showcase-desc="Pieza de manga y anime en negro y gris con trazo limpio, sombreado suave en trama y composición anatómica adaptada a la curva del hombro."
+              data-showcase-artist="Miguel Ángel"
+              data-showcase-zone="Hombro y brazo superior"
+              data-showcase-duration="1 sesión · Anime"
+            >
+              <div class="showcase-item-left">
+                <span class="showcase-index">03</span>
+                <div class="stack-sm">
+                  <span class="bold-m">Goku y Gohan</span>
+                  <span class="regular-s">Anime · Miguel Ángel</span>
+                </div>
+              </div>
+              <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </button>
+
+            <button
+              type="button"
+              class="showcase-item"
+              role="tab"
+              aria-selected="false"
+              data-showcase-src="assets/images/tattoo-04.webp"
+              data-showcase-alt="Tatuaje fine line botánico de peonía y ramas de hojas en hombro y clavícula"
+              data-showcase-title="Peonía botánica en hombro y clavícula"
+              data-showcase-desc="Flujo orgánico diseñado sobre la anatomía del hombro hasta la clavícula, combinando línea fina precisa con sombreado punteado suave en pétalos y hojas."
+              data-showcase-artist="TRAZART Tattoo"
+              data-showcase-zone="Hombro y clavícula"
+              data-showcase-duration="1 sesión · Fine Line"
+            >
+              <div class="showcase-item-left">
+                <span class="showcase-index">04</span>
+                <div class="stack-sm">
+                  <span class="bold-m">Peonía y ramas</span>
+                  <span class="regular-s">Fine Line · TRAZART Tattoo</span>
+                </div>
+              </div>
+              <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </button>
+          </div>
+
+          <article class="showcase-stage">
+            <div class="showcase-media">
+              <img
+                id="showcase-image"
+                src="assets/images/tattoo-01.webp"
+                alt="Tatuaje conmemorativo en negro y gris de abuelo y niño bajo la luna llena"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+
+            <div class="showcase-caption">
+              <div class="stack-sm">
+                <h3 id="showcase-title" class="heading-3">Escena familiar bajo la luna</h3>
+              </div>
+
+              <div class="showcase-specs">
+                <div class="stack-sm">
+                  <span class="bold-s text-secondary">Artista</span>
+                  <span id="showcase-artist" class="bold-m">Miguel Ángel</span>
+                </div>
+                <div class="stack-sm">
+                  <span class="bold-s text-secondary">Zona</span>
+                  <span id="showcase-zone" class="bold-m">Antebrazo</span>
+                </div>
+                <div class="stack-sm">
+                  <span class="bold-s text-secondary">Sesión</span>
+                  <span id="showcase-duration" class="bold-m">1 sesión · Negro y gris</span>
+                </div>
+              </div>
+
+              <div class="cluster">
+                <a
+                  id="showcase-whatsapp"
+                  href="https://wa.me/34699586316?text=Hola%20TRAZART%20Tattoo%2C%20quiero%20un%20presupuesto%20similar%20a%20%22Escena%20familiar%20bajo%20la%20luna%22%20de%20Miguel%20%C3%81ngel."
+                  data-ref-title="Escena familiar bajo la luna"
+                  data-ref-artist="Miguel Ángel"
+                  data-ref-zone="Antebrazo"
+                  data-ref-style="Realismo"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-primary"
+                >
+                  <span>Quiero algo similar</span>
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M5 12h14M13 6l6 6-6 6" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Como Funciona o Orçamento (Proceso) -->
+    <section id="proceso" class="section section-surface">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow bold-s">Sin formularios largos</span>
+          <h2 class="heading-2">Cómo funciona el presupuesto</h2>
+          <p class="regular-m">
+            Tres pasos directos por WhatsApp para valorar tu idea, asignarte al artista adecuado y cerrar tu cita.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="step-card reveal">
+            <span class="step-number">01</span>
+            <h3 class="heading-3">Envía tu idea y tamaño por WhatsApp</h3>
+            <p class="regular-m">
+              Cuéntanos qué quieres tatuarte, la zona del cuerpo, el tamaño aproximado en cm y 1 o 2 fotos de referencia.
+            </p>
+          </article>
+
+          <article class="step-card reveal">
+            <span class="step-number">02</span>
+            <h3 class="heading-3">Recibe el presupuesto y agenda</h3>
+            <p class="regular-m">
+              Te respondemos en menos de 24h con precio cerrado, duración estimada y fechas libres para reservar con señal.
+            </p>
+          </article>
+
+          <article class="step-card reveal">
+            <span class="step-number">03</span>
+            <h3 class="heading-3">Sesión en el estudio</h3>
+            <p class="regular-m">
+              Revisamos el diseño final juntos sobre tu piel antes de empezar, tatuamos en cabina privada y te explicamos el cuidado.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Avaliações (Reseñas) -->
+    <section id="resenas" class="section section-reviews">
+      <div class="reviews-sticky-stage" aria-hidden="false">
+        <div class="reviews-stage-bg" aria-hidden="true"></div>
+        <div class="reviews-hero-copy">
+          <h2 class="reviews-hero-title">Clientes que confían en nuestra tinta.</h2>
+          <p class="reviews-hero-sub">
+            Opiniones reales sobre el trato, la limpieza de las cabinas y el resultado tras la cicatrización.
+          </p>
+        </div>
+      </div>
+
+      <div class="container reviews-flow-wrap">
+        <div class="reviews-flow">
+          <article class="review-card">
+            <div class="stack-md">
+              <div class="review-stars" aria-label="5 de 5 estrellas">
+                <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+              </div>
+              <p class="review-quote">
+                &quot;Me hice un antebrazo entero de realismo con Miguel Ángel y el nivel de detalle es impresionante.&quot;
+              </p>
+              <p class="review-detail">
+                Todo el material estéril abierto delante de mí, estudio impecable en Torre del Mar y trato cercano de principio a fin.
+              </p>
+            </div>
+            <div class="review-author">
+              <span class="review-avatar" aria-hidden="true">AM</span>
+              <div class="review-author-meta">
+                <span class="bold-m">Alejandro Morales</span>
+                <span class="regular-s">Realismo</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="stack-md">
+              <div class="review-stars" aria-label="5 de 5 estrellas">
+                <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+              </div>
+              <p class="review-quote">
+                &quot;Buscaba una pieza botánica en línea fina que fluyera por el hombro y clavícula, y acertaron a la primera.&quot;
+              </p>
+              <p class="review-detail">
+                Me asesoraron con el tamaño y la colocación exacta para que quede elegante y cicatrice nítida.
+              </p>
+            </div>
+            <div class="review-author">
+              <span class="review-avatar" aria-hidden="true">PD</span>
+              <div class="review-author-meta">
+                <span class="bold-m">Paula Domínguez</span>
+                <span class="regular-s">Fine Line</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="stack-md">
+              <div class="review-stars" aria-label="5 de 5 estrellas">
+                <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+              </div>
+              <p class="review-quote">
+                &quot;Fui a por un tatuaje de Dragon Ball y superó cualquier expectativa. El sombreado y el trazo son brutales.&quot;
+              </p>
+              <p class="review-detail">
+                Presupuesto claro por WhatsApp desde el primer mensaje y cero prisas durante la sesión.
+              </p>
+            </div>
+            <div class="review-author">
+              <span class="review-avatar" aria-hidden="true">JH</span>
+              <div class="review-author-meta">
+                <span class="bold-m">Javier Herrera</span>
+                <span class="regular-s">Anime</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="stack-md">
+              <div class="review-stars" aria-label="5 de 5 estrellas">
+                <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+              </div>
+              <p class="review-quote">
+                &quot;Era mi primer tatuaje a color y estaba algo nervioso, pero en TRAZART transmiten mucha calma y profesionalidad.&quot;
+              </p>
+              <p class="review-detail">
+                Los colores quedaron súper vivos tras curar y las pautas de cuidado posterior fueron muy claras.
+              </p>
+            </div>
+            <div class="review-author">
+              <span class="review-avatar" aria-hidden="true">CV</span>
+              <div class="review-author-meta">
+                <span class="bold-m">Carmen Vázquez</span>
+                <span class="regular-s">Color</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Perguntas Frequentes (FAQ) -->
+    <section id="faq" class="section section-surface">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow bold-s">Dudas frecuentes</span>
+          <h2 class="heading-2">Preguntas frecuentes</h2>
+        </div>
+
+        <div class="faq-list reveal">
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="true">
+              <span class="bold-m">¿Cómo funciona la señal para reservar cita?</span>
+              <svg class="icon icon-md faq-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 5v14M5 12h14" />
+              </svg>
+            </button>
+            <div class="faq-panel is-open">
+              <p class="regular-m">
+                Para bloquear día y cabina solicitamos una señal previa que se descuenta íntegramente del precio final del tatuaje. Si necesitas cambiar la fecha, avísanos con al menos 48 horas de antelación por WhatsApp.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span class="bold-m">¿Qué cuidados debo seguir después de tatuarme?</span>
+              <svg class="icon icon-md faq-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 5v14M5 12h14" />
+              </svg>
+            </button>
+            <div class="faq-panel">
+              <p class="regular-m">
+                Al terminar colocamos un parche protector transpirable o film según la pieza y te entregamos las indicaciones: lavado con jabón neutro, hidratación ligera sin exceso, evitar sol directo, piscina o mar durante 15 días y no rascar las costras.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span class="bold-m">¿Cuál es la edad mínima para tatuarse?</span>
+              <svg class="icon icon-md faq-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 5v14M5 12h14" />
+              </svg>
+            </button>
+            <div class="faq-panel">
+              <p class="regular-m">
+                La edad mínima en nuestro estudio es de 18 años cumplidos, presentando DNI, NIE o pasaporte en vigor el día de la sesión.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span class="bold-m">¿Qué métodos de pago aceptáis en el estudio?</span>
+              <svg class="icon icon-md faq-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 5v14M5 12h14" />
+              </svg>
+            </button>
+            <div class="faq-panel">
+              <p class="regular-m">
+                Aceptamos Bizum, tarjeta y efectivo directamente en el estudio. Escríbenos por WhatsApp con tu idea y zona del cuerpo para darte una valoración clara.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span class="bold-m">¿Hacéis diseños personalizados o cover-ups?</span>
+              <svg class="icon icon-md faq-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 5v14M5 12h14" />
+              </svg>
+            </button>
+            <div class="faq-panel">
+              <p class="regular-m">
+                Sí. Trabajamos cada diseño a medida según tu anatomía. Si quieres cubrir un tatuaje antiguo, envíanos una foto nítida con luz natural por WhatsApp para valorarlo sin compromiso.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Localização e Contato (Contacto) -->
+    <section id="contacto" class="section">
+      <div class="container">
+        <div class="split-layout">
+          <div class="stack-lg reveal">
+            <div>
+              <span class="eyebrow bold-s">Visítanos o escríbenos</span>
+              <h2 class="heading-2">Ubicación y contacto</h2>
+            </div>
+
+            <div class="contact-meta-list">
+              <div class="contact-meta-row">
+                <span class="bold-s text-secondary">Dirección exacta</span>
+                <span class="bold-m">Calle Custodio Puga, 6 · 29740 Torre del Mar, Málaga</span>
+              </div>
+              <div class="contact-meta-row">
+                <span class="bold-s text-secondary">Horario de atención</span>
+                <span class="bold-m">Lunes a Sábado · 11:00 a 20:00 (con cita previa)</span>
+              </div>
+              <div class="contact-meta-row">
+                <span class="bold-s text-secondary">Teléfono / WhatsApp</span>
+                <span class="bold-m">+34 699 58 63 16</span>
+              </div>
+            </div>
+
+            <div class="cluster">
+              <a
+                href="https://wa.me/34699586316?text=Hola%20TRAZART%20Tattoo%2C%20quiero%20pedir%20presupuesto%20para%20un%20tatuaje."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary"
+              >
+                <span>Pedir presupuesto por WhatsApp</span>
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M5 12h14M13 6l6 6-6 6" />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="map-frame reveal">
+            <iframe
+              title="Mapa de ubicación de TRAZART Tattoo en Torre del Mar"
+              src="https://www.google.com/maps?q=Calle+Custodio+Puga+6%2C+29740+Torre+del+Mar%2C+Malaga%2C+Espana&output=embed"
+             
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé (Footer) -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="stack-sm">
+        <span class="heading-4">TRAZART Tattoo · Estudio de Tatuajes</span>
+        <span class="regular-s">Calle Custodio Puga, 6, 29740 Torre del Mar, Málaga, España · © 2026 TRAZART Tattoo Studio</span>
+      </div>
+
+      <div class="footer-legal-links">
+        <button type="button" class="nav-link bold-s btn-link" data-legal="aviso">Aviso Legal</button>
+        <button type="button" class="nav-link bold-s btn-link" data-legal="privacidad">Política de Privacidad</button>
+        <a
+          href="https://www.instagram.com/trazart_studiotattoo/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-icon"
+          aria-label="Instagram de TRAZART Tattoo"
+        >
+          <svg class="icon icon-md" viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" />
+            <circle cx="12" cy="12" r="4" />
+            <circle cx="17.5" cy="6.5" r="0.8" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Legal Info Modal (Aviso Legal / Política de Privacidad) -->
+  <div id="legal-modal" class="legal-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="legal-modal-title">
+    <div class="legal-modal-card">
+      <div class="legal-modal-header">
+        <h3 id="legal-modal-title" class="heading-3"></h3>
+        <button id="legal-modal-close" type="button" class="btn-icon" aria-label="Cerrar aviso legal">
+          <svg class="icon icon-md" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18" />
+          </svg>
+        </button>
+      </div>
+      <div id="legal-modal-body" class="stack-md regular-m"></div>
+    </div>
+  </div>
+
+  <!-- WhatsApp Triage Modal -->
+  <div id="triage-modal" class="triage-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="triage-modal-title">
+    <div class="triage-modal-card">
+      <div class="triage-modal-header">
+        <div class="stack-sm">
+          <div class="triage-step-meta">
+            <span class="eyebrow bold-s">Triaje rápido</span>
+            <span id="triage-step-counter" class="triage-step-counter bold-s">01 / 04</span>
+          </div>
+          <h3 id="triage-modal-title" class="heading-3">Estilo y zona</h3>
+        </div>
+        <button id="triage-modal-close" type="button" class="btn-icon" aria-label="Cerrar triaje">
+          <svg class="icon icon-md" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="triage-progress" aria-hidden="true">
+        <div id="triage-progress-bar" class="triage-progress-bar"></div>
+      </div>
+
+      <form id="triage-form" class="triage-form" novalidate>
+        <!-- Paso 1: Estilo y Zona -->
+        <div class="triage-step is-active" data-triage-step="1">
+          <div class="triage-group">
+            <span class="triage-label bold-s">Estilo del tatuaje <span class="text-secondary">(obligatorio)</span></span>
+            <div class="triage-chips" data-triage-group="style" role="radiogroup" aria-label="Estilo del tatuaje">
+              <button type="button" class="triage-chip" data-value="Realismo" aria-checked="false" role="radio">Realismo</button>
+              <button type="button" class="triage-chip" data-value="Blackwork" aria-checked="false" role="radio">Blackwork</button>
+              <button type="button" class="triage-chip" data-value="Fine Line" aria-checked="false" role="radio">Fine Line</button>
+              <button type="button" class="triage-chip" data-value="Color" aria-checked="false" role="radio">Color</button>
+              <button type="button" class="triage-chip" data-value="Anime" aria-checked="false" role="radio">Anime</button>
+              <button type="button" class="triage-chip" data-value="A consultar" aria-checked="false" role="radio">A consultar</button>
+            </div>
+          </div>
+
+          <div class="triage-group">
+            <span class="triage-label bold-s">Zona del cuerpo <span class="text-secondary">(obligatorio)</span></span>
+            <div class="triage-chips" data-triage-group="zone" role="radiogroup" aria-label="Zona del cuerpo">
+              <button type="button" class="triage-chip" data-value="Antebrazo" aria-checked="false" role="radio">Antebrazo</button>
+              <button type="button" class="triage-chip" data-value="Brazo / Hombro" aria-checked="false" role="radio">Brazo / Hombro</button>
+              <button type="button" class="triage-chip" data-value="Pierna / Gemelo" aria-checked="false" role="radio">Pierna / Gemelo</button>
+              <button type="button" class="triage-chip" data-value="Espalda / Pecho" aria-checked="false" role="radio">Espalda / Pecho</button>
+              <button type="button" class="triage-chip" data-value="Mano / Cuello" aria-checked="false" role="radio">Mano / Cuello</button>
+              <button type="button" class="triage-chip" data-value="Otra zona" aria-checked="false" role="radio">Otra zona</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Paso 2: Tamaño, Tinta y Artista -->
+        <div class="triage-step" data-triage-step="2" hidden>
+          <div class="triage-group">
+            <span class="triage-label bold-s">Tamaño aproximado</span>
+            <div class="triage-chips" data-triage-group="size" role="radiogroup" aria-label="Tamaño aproximado">
+              <button type="button" class="triage-chip" data-value="Mini (< 5 cm)" aria-checked="false" role="radio">Mini (&lt; 5 cm)</button>
+              <button type="button" class="triage-chip" data-value="Pequeño (5–10 cm)" aria-checked="false" role="radio">5–10 cm</button>
+              <button type="button" class="triage-chip" data-value="Mediano (10–20 cm)" aria-checked="false" role="radio">10–20 cm</button>
+              <button type="button" class="triage-chip" data-value="Grande (+20 cm)" aria-checked="false" role="radio">+20 cm</button>
+            </div>
+          </div>
+
+          <div class="triage-group">
+            <span class="triage-label bold-s">Tinta / Acabado</span>
+            <div class="triage-chips" data-triage-group="ink" role="radiogroup" aria-label="Tinta o acabado">
+              <button type="button" class="triage-chip is-selected" data-value="Negro y gris" aria-checked="true" role="radio">Negro y gris</button>
+              <button type="button" class="triage-chip" data-value="Línea fina" aria-checked="false" role="radio">Línea fina</button>
+              <button type="button" class="triage-chip" data-value="Con color" aria-checked="false" role="radio">Con color</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Paso 3: Fecha y Detalles -->
+        <div class="triage-step" data-triage-step="3" hidden>
+          <div class="triage-row-2">
+            <div class="triage-group">
+              <span id="triage-date-label" class="triage-label bold-s">Fecha deseada</span>
+              <div class="triage-date-field">
+                <input id="triage-date" type="hidden" value="" />
+                <button
+                  type="button"
+                  id="triage-date-trigger"
+                  class="triage-input triage-date-trigger"
+                  aria-labelledby="triage-date-label"
+                  aria-expanded="false"
+                  aria-haspopup="dialog"
+                >
+                  <span id="triage-date-display" class="triage-date-placeholder">Seleccionar fecha</span>
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                    <rect x="3" y="4" width="18" height="17" />
+                    <path d="M16 2v4M8 2v4M3 10h18" />
+                  </svg>
+                </button>
+
+                <div id="triage-calendar" class="triage-calendar-popover" role="dialog" aria-label="Elegir fecha" hidden>
+                  <div class="triage-cal-header">
+                    <button type="button" id="triage-cal-prev" class="triage-cal-nav" aria-label="Mes anterior">
+                      <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M15 6l-6 6 6 6" />
+                      </svg>
+                    </button>
+                    <span id="triage-cal-month" class="bold-s"></span>
+                    <button type="button" id="triage-cal-next" class="triage-cal-nav" aria-label="Mes siguiente">
+                      <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M9 6l6 6-6 6" />
+                      </svg>
+                    </button>
+                  </div>
+                  <div class="triage-cal-weekdays" aria-hidden="true">
+                    <span>L</span><span>M</span><span>X</span><span>J</span><span>V</span><span>S</span><span>D</span>
+                  </div>
+                  <div id="triage-cal-grid" class="triage-cal-grid" role="grid"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="triage-group">
+              <span class="triage-label bold-s">Franja horaria</span>
+              <div class="triage-chips" data-triage-group="slot" role="radiogroup" aria-label="Franja horaria">
+                <button type="button" class="triage-chip is-selected" data-value="Flexible" aria-checked="true" role="radio">Flexible</button>
+                <button type="button" class="triage-chip" data-value="Mañana (11:00–14:30)" aria-checked="false" role="radio">Mañana</button>
+                <button type="button" class="triage-chip" data-value="Tarde (15:30–20:00)" aria-checked="false" role="radio">Tarde</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="triage-row-2">
+            <div class="triage-group">
+              <label for="triage-name" class="triage-label bold-s">Tu nombre</label>
+              <input id="triage-name" type="text" class="triage-input" placeholder="Ej. Laura Martínez" autocomplete="name" />
+            </div>
+
+            <div class="triage-group">
+              <label for="triage-notes" class="triage-label bold-s">Idea o detalles</label>
+              <input id="triage-notes" type="text" class="triage-input" placeholder="Ej. Tengo fotos de referencia..." />
+            </div>
+          </div>
+        </div>
+
+        <!-- Paso 4: Resumen y Envío -->
+        <div class="triage-step" data-triage-step="4" hidden>
+          <div class="triage-preview">
+            <span class="bold-s text-secondary">Mensaje listo para WhatsApp</span>
+            <p id="triage-preview-text" class="triage-preview-text regular-s"></p>
+          </div>
+          <p class="triage-hint regular-s text-secondary">
+            Al pulsar enviar se abrirá WhatsApp con tu mensaje ya redactado. Si tienes fotos de referencia, podrás adjuntarlas directamente en el chat.
+          </p>
+        </div>
+
+        <p id="triage-error" class="triage-error regular-s" role="alert" hidden></p>
+
+        <div class="triage-actions">
+          <button type="button" id="triage-prev" class="btn btn-ghost" hidden>Atrás</button>
+          <button type="button" id="triage-cancel" class="btn btn-ghost">Cancelar</button>
+          <button type="button" id="triage-next" class="btn btn-primary">
+            <span>Siguiente</span>
+            <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6" />
+            </svg>
+          </button>
+          <button type="submit" id="triage-submit" class="btn btn-whatsapp" hidden>
+            <span>Enviar por WhatsApp</span>
+            <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6" />
+            </svg>
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
