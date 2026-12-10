@@ -1817,21 +1817,6 @@ html.is-safari .tattoo-band-bg img {
   color: var(--text-secondary);
 }
 
-.team-card-handle {
-  display: inline-block;
-  width: fit-content;
-  margin-top: 2px;
-  font-size: 12px;
-  letter-spacing: 0.04em;
-  color: var(--text-muted);
-  text-decoration: none;
-  transition: color 0.2s ease;
-}
-
-.team-card-handle:hover {
-  color: var(--text-primary);
-}
-
 @media (min-width: 640px) {
   .team-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
